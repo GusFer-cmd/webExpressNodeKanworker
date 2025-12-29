@@ -1,0 +1,5 @@
+npm init -y
+npm install express sqlite3 typeorm reflect-metadata cors bcrypt jsonwebtoken
+npm install nodemon -D
+npm create vite@latest
+https://tailwindcss.com/docs/installation/using-vite
